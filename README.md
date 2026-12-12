@@ -15,6 +15,7 @@ Each project has its own README, licence and releases. Pick by the job you have.
 |---|---|---|
 | [FHE Oracle](https://github.com/BAder82t/fhe-oracle-oss) | Searches for inputs where an encrypted program diverges from its plaintext reference, and turns them into reproducible tests. | `pip install fhe-oracle` |
 | [fhe-attack-replay](https://github.com/BAder82t/fhe-attack-replay) | Replays published FHE attacks against your library and parameters, as a CI gate. Alpha. | `pip install fhe-attack-replay`, or the [GitHub Action](https://github.com/marketplace/actions/fhe-attack-replay) |
+| [VaultBytes Verify](https://github.com/BAder82t/verify-action) | A GitHub Action that checks an FHE library computes the right answer, on every push. | Private pilot: a token is needed |
 
 **Measure and explain models on encrypted data**
 
@@ -23,6 +24,12 @@ Each project has its own README, licence and releases. Pick by the job you have.
 | [fairlearn-fhe](https://github.com/BAder82t/fairlearn-fhe) | Fairlearn metrics on encrypted predictions: swap the import, encrypt the predictions, keep the same metric calls. | `pip install fairlearn-fhe` |
 | [regaudit-fhe](https://github.com/BAder82t/regaudit-fhe) | Signed, checkable evidence for AI audits, verified against keys the reviewer chose. | `pip install regaudit-fhe` |
 | [BHDR](https://github.com/BAder82t/bhdr-encrypted-shap) | Kernel SHAP regression under CKKS: the reference kernel and its paper. | [paper](https://doi.org/10.5281/zenodo.19791788) |
+
+**Run computations across organisations without sharing the data**
+
+| Project | What it does | Status |
+|---|---|---|
+| [Encompute](https://github.com/BAder82t/Encompute) | A compiler and trust runtime for confidential AI: mark values secret in Python, run the program encrypted on a machine that never holds the key, and check the answer against plain Python. | Pre-1.0 |
 
 **Security analysis anyone can recompute**
 
